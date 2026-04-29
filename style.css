@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box ;
+}
+
+body{
+    background-image: url(candybg.gif);
+    background-repeat:  no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.landing-pai{
+background-image: url(chocolate.jpg);
+background-repeat:  no-repeat;
+background-attachment: fixed;
+background-size: cover;
+background-color: rgb(123, 55, 0);
+width: 600px;
+height: 300px;
+display: flex;
+border-radius: 25px;
+box-shadow: 15px 15px 20px black;
+}
+
+.lado-direito{
+width: 40%;
+display: flex;
+flex-direction: column;
+padding: 4px;
+}
+
+.lado-esquerdo{
+width: 80%;
+overflow: hidden;
+display: flex;
+justify-content: right;
+}
+
+.lado-esquerdo img{
+    filter: drop-shadow(50);
+}
+
+.lado-direito h2{
+    font-size: 20px;
+}
+.texto{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.dados{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   
+}
+.dados input{
+    padding: 5px;
+}
+
+.dados button{
+    padding: 5px;
+    background-color: darkblue;
+    color: beige;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ .dados button:hover{
+    background-color: rgb(238, 14, 14);
+    font-size: 15px;
+ }
